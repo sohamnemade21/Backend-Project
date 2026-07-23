@@ -8,16 +8,31 @@
   "type": "module",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js",
-    "dev": "node index.js",
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "dev:db": "node start-dev-db.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
     "@tailwindcss/cli": "^4.3.1",
+    "@types/set-cookie-parser": "^2.4.10",
+    "bcrypt": "^6.0.0",
+    "cloudinary": "^2.10.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-validator": "^7.3.2",
+    "jsonwebtoken": "^9.0.3",
+    "mailgen": "^2.0.34",
+    "mongoose": "^9.8.0",
+    "multer": "^2.2.0",
+    "nodemailer": "^9.0.3",
     "tailwindcss": "^4.3.1"
   },
   "devDependencies": {
+    "mongodb-memory-server": "^11.2.0",
+    "nodemon": "3.1.14",
     "prettier": "3.9.5"
-    
   }
 }
