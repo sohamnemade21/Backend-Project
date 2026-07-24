@@ -3,6 +3,8 @@ import cors from "cors";
 import healthCheckRouter from "./routes/healthcheck.routes.js";
 import authRouter from "./routes/auth.routes.js";
 
+import projectRouter from "./routes/project.routes.js"; 
+
 import cookieParser from "cookie-parser"; 
 
 const app = express();
@@ -32,4 +34,5 @@ app.get("/", (req, res) => {
     res.send("This is my first backend programming");
 });
 
+app.use("/api/v1/projects", projectRouter); 
 export default app;
